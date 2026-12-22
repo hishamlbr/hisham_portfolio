@@ -2,254 +2,259 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My portfolio</title>
+    <meta name="description" content="Hicham Labrahmi — Computer Science Teacher, Master's student in Web Intelligence &amp; Data Science (WISD) at FSDM Fès, and Python &amp; Web Developer. Creator of EvalStar, a gamified student assessment platform.">
+    <title>Hicham Labrahmi — Computer Science Teacher &amp; Web Developer</title>
     <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
-    <header class="header">
-        <a href="#" class="logo">Hisham</a>
-
-        <nav class="navbar">
-            <a class="nav
-             " href="#home">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                Home
-              </a>
-              <a class="nav
-               " href="#about">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                About
-              </a>
-              <a class="nav
-               " href="#skills">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                Skills
-              </a>
-              <a class="nav
-               " href="#projects">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                Projects
-              </a>
-              <a class="nav
-               " href="#contact">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                Contact
-              </a>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="logo" href="#home">Hicham<span>Labrahmi</span></a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
-
-    <section class="home" id="home">
-        <div class="home-content">
-
-            <h4>Hi, It's me</h4>
-            <h1>Hicham LABRAHMI</h1>
-            <h3>informatics student </h3>
-            <p>I am an informatics student at ESEF Oujda, currently in my last year of studies...</p>
-        
-            <div class="btn-box">
-                <a href="#about">More about me</a>
-                <a href="#contact">Let's contact</a>
-            </div>
-            
-            <div class="social">
-                <a href="https://web.facebook.com/hicham.lbrahmi.5"><i class='bx bxl-facebook'></i></a>
-                <a href="https://www.instagram.com/_labrahmi_/"><i class='bx bxl-instagram'></i></a>
-                <a href="https://www.linkedin.com/in/hicham-labrahmi-5609b1292/"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://wa.me/+212636145092"><i class='bx bxl-whatsapp'></i></a>
-                <a href="https://github.com/hishamlbr"><i class='bx bxl-github'></i></a>
-            </div>
-            
-            
-        </div>
-    </section>
-    <section class="about" id="about">
-        
-        <div class="about-texts">
-            <h1>About <span>Me</span></h1>
-        <p>
-            Hello! I'm an informatics student at ESEF Oujda, currently in my final year of studies. Over the course of my academic journey, I've had the privilege to immerse myself in a diverse range of programming languages and technologies. From the foundations of web development with HTML and CSS to dynamic server-side scripting with PHP, and from the robust capabilities of Java to the efficiency of C++, my learning path has been rich and varied. <br>
-
-In addition to mastering programming languages, I've explored multimedia technology, honing my skills in creating engaging and inter digital content. Databases and SQL have been integral parts of my education, allowing me to understand and manipulate data efficiently.
-        </p>
-        </div>
-        <div class="about-img">
-            <img  src="about.png" alt="">
-        </div>
-    </section>
-
-    <section class="skills" id="skills">
-        <div class="skills-row">
-
-            <div class="skills-col">
-                <h3 class="title"> <span>Coding</span> skills</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-                        <div class="progress">
-                            <h3>HTML <span>90%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>CSS <span>50%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>PHP <span>50%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>C++ <span>70%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>PYTHON <span>85%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>JAVA <span>10%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                        <div class="progress">
-                            <h3>SQL <span>80%</span></h3>
-                            <div class="bar"><span></span></div>
-                        </div>
-                    </div>
+    <main>
+        <!-- Hero -->
+        <section class="hero container" id="home">
+            <div class="hero-text">
+                <p class="hero-kicker">Hello, I'm</p>
+                <h1>Hicham Labrahmi</h1>
+                <p class="hero-role">Computer Science Teacher | Master's Student in Web Intelligence &amp; Data Science | Python &amp; Web Developer</p>
+                <p class="hero-intro">
+                    Based in Morocco, between Oujda — where I teach computer science at middle-school
+                    level — and Fès, where I am completing a Master's degree in Web Intelligence and
+                    Data Science (WISD) at FSDM. My work sits at the intersection of
+                    <strong>education, web development, data and artificial intelligence</strong>:
+                    I build tools that make learning and assessment more engaging, and I create short
+                    educational videos that explain computer science simply.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View my projects</a>
+                    <a class="btn btn-outline" href="https://github.com/hishamlbr" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn btn-outline" href="https://www.linkedin.com/in/hicham-labrahmi-5609b1292/" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
             </div>
-        </div>
-       
-    </section>
+            <div class="hero-photo">
+                <img src="about.png" alt="Portrait of Hicham Labrahmi">
+            </div>
+        </section>
 
-    <section class="projects" id="projects">
-
-        <h1>Latest <span>projects</span></h1>
-        <div class="content-pr">
-            <div class="card-pr">
-                <div class="img-pr">
-                    <img src="proj1.jpg" alt="">
+        <!-- About -->
+        <section class="section container" id="about">
+            <h2 class="section-title">About me</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>🎓 Teaching</h3>
+                    <p>
+                        I teach computer science at Collège Imam Muslim in Oujda, to 7 classes of
+                        middle-school students. In the classroom, my goal is to make computing
+                        concrete and motivating — from peripherals and office tools to programming
+                        and networks.
+                    </p>
                 </div>
-                <div class="info-pr">
-                    <strong><span>Python & Selenium</span></strong>
-                    <p>Auto Notifier for New Wallapop Listings (Cars) - Telegram Bot Demo</p>
-                    <a href="https://youtu.be/nL9FKN_fyCE?si=nXCnav
-                    syaFdO55s29"><i class='bx bx-link-external'></i></a>
+                <div class="about-card">
+                    <h3>📚 Master's studies</h3>
+                    <p>
+                        Alongside teaching, I am a Master's student in Web Intelligence &amp; Data
+                        Science (WISD) at FSDM, Fès, in a weekend programme designed for working
+                        professionals. My focus is data and artificial intelligence applied to education.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <h3>💻 Building</h3>
+                    <p>
+                        I develop web applications with Laravel, React, Python and Java. My flagship
+                        project, <strong>EvalStar</strong>, turns student assessment into a motivating
+                        experience based on a star reward system.
+                    </p>
                 </div>
             </div>
+        </section>
 
-            <div class="card-pr">
-                <div class="img-pr">
-                    <img src="proj2.png" alt="">
+        <!-- Projects -->
+        <section class="section container" id="projects">
+            <h2 class="section-title">Projects</h2>
+
+            <article class="featured-project">
+                <div class="featured-media">
+                    <img src="https://raw.githubusercontent.com/hishamlbr/EvalStar/main/docs/screenshots/teacher-dashboard.jpg"
+                         alt="EvalStar teacher dashboard screenshot" loading="lazy">
+                    <img src="https://raw.githubusercontent.com/hishamlbr/EvalStar/main/docs/screenshots/star-reward.jpg"
+                         alt="EvalStar star reward screen shown to a student after an assessment" loading="lazy">
                 </div>
-                <div class="info-pr">
-                    <strong><span>Python-Tkinter-API integration</span></strong>
-                    <p>Prayer Timing app and adhan for Desktop</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
+                <div class="featured-body">
+                    <p class="project-label">⭐ Featured project</p>
+                    <h3>EvalStar</h3>
+                    <p>
+                        A gamified student assessment platform based on a star reward system.
+                        Teachers create multiple-choice assessments and assign them to their groups;
+                        students submit their answers and immediately see the stars they earned,
+                        with a class ranking and a top-3 podium. It includes separate spaces for
+                        administrators, teachers and students, with token-based authentication
+                        (Laravel Sanctum).
+                    </p>
+                    <p>
+                        Developed as a supervised personal project (PPE) at CRMEF during the
+                        2024–2025 academic year, under the supervision of Hassan Razouki.
+                    </p>
+                    <ul class="tags" aria-label="Technologies used">
+                        <li>Laravel</li><li>React</li><li>MySQL</li><li>REST API</li>
+                        <li>Material UI</li><li>Gamification</li>
+                    </ul>
+                    <a class="btn btn-primary" href="https://github.com/hishamlbr/EvalStar" target="_blank" rel="noopener">View on GitHub</a>
+                </div>
+            </article>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <img src="proj2.png" alt="Quiz Coding web application screenshot" loading="lazy">
+                    <h3>Quiz Coding</h3>
+                    <p>A quiz web application with login and registration, built to practise web development end to end.</p>
+                    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul>
+                    <a href="https://github.com/hishamlbr/Quiz_coding" target="_blank" rel="noopener">View on GitHub →</a>
+                </article>
+
+                <article class="project-card">
+                    <img src="proj4.jpg" alt="Employee System Management desktop application screenshot" loading="lazy">
+                    <h3>Employee System Management</h3>
+                    <p>A Java desktop application for managing employees, with a MySQL database.</p>
+                    <ul class="tags"><li>Java</li><li>JavaFX</li><li>MySQL</li><li>CRUD</li></ul>
+                    <a href="https://github.com/hishamlbr/Employe-System-management" target="_blank" rel="noopener">View on GitHub →</a>
+                </article>
+
+                <article class="project-card">
+                    <img src="proj3.png" alt="Autoformation Web exercises screenshot" loading="lazy">
+                    <h3>Autoformation Web</h3>
+                    <p>Web self-training exercises from my journey learning HTML and CSS.</p>
+                    <ul class="tags"><li>HTML</li><li>CSS</li><li>Learning</li></ul>
+                    <a href="https://github.com/hishamlbr/autoformation-web" target="_blank" rel="noopener">View on GitHub →</a>
+                </article>
+
+                <article class="project-card">
+                    <img src="proj5.png" alt="Prayer Timing Python application screenshot" loading="lazy">
+                    <h3>Prayer Timing</h3>
+                    <p>A small Python application that shows prayer times for your local date and location.</p>
+                    <ul class="tags"><li>Python</li></ul>
+                    <a href="https://github.com/hishamlbr/prayer_timing" target="_blank" rel="noopener">View on GitHub →</a>
+                </article>
+
+                <article class="project-card">
+                    <img src="proj6.png" alt="Contact Book Python application screenshot" loading="lazy">
+                    <h3>Contact Book</h3>
+                    <p>A contact book desktop application with full CRUD operations, built with Python and Tkinter.</p>
+                    <ul class="tags"><li>Python</li><li>Tkinter</li><li>CRUD</li></ul>
+                    <a href="https://github.com/hishamlbr/Contact_book" target="_blank" rel="noopener">View on GitHub →</a>
+                </article>
+
+                <article class="project-card">
+                    <img src="proj1.jpg" alt="Educational video thumbnail" loading="lazy">
+                    <h3>Educational videos</h3>
+                    <p>Short videos that explain computer science simply for middle-school students.</p>
+                    <ul class="tags"><li>Education</li><li>Video</li></ul>
+                    <a href="https://youtu.be/SlPgk-yODRo" target="_blank" rel="noopener">Watch on YouTube →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section container" id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <ul class="tags"><li>Python</li><li>Java</li><li>PHP</li><li>JavaScript</li><li>SQL</li></ul>
+                </div>
+                <div class="skill-group">
+                    <h3>Web</h3>
+                    <ul class="tags"><li>Laravel</li><li>React</li><li>HTML</li><li>CSS</li></ul>
+                </div>
+                <div class="skill-group">
+                    <h3>Databases</h3>
+                    <ul class="tags"><li>MySQL</li><li>Oracle Database</li></ul>
+                </div>
+                <div class="skill-group">
+                    <h3>Tools</h3>
+                    <ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li><li>IntelliJ IDEA</li></ul>
+                </div>
+                <div class="skill-group skill-group-wide">
+                    <h3>Currently studying</h3>
+                    <ul class="tags">
+                        <li>JEE</li><li>Artificial intelligence</li><li>Advanced databases</li>
+                        <li>Multidimensional statistics</li><li>Data exchange &amp; interoperability</li>
+                    </ul>
                 </div>
             </div>
+        </section>
 
-            <div class="card-pr">
-                <div class="img-pr">
-                    <img src="proj3.png" alt="">
-                </div>
-                <div class="info-pr">
-                    <strong><span>Python-Tkinter-MySql</span></strong>
-                    <p>Contact Book App for Desktop</p>
-                    <a href="https://youtu.be/SlPgk-yODRo?si=3AUzFOXLckuP7IaS"><i class='bx bx-link-external'></i></a>
-                </div>
+        <!-- Journey -->
+        <section class="section container" id="journey">
+            <h2 class="section-title">My journey</h2>
+            <ol class="timeline">
+                <li>
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <h3>Computer science studies — ESEF Oujda</h3>
+                    <p>Initial training in computer science and education in Oujda, where my first web and Python projects were born.</p>
+                </li>
+                <li>
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <h3>Teacher training — CRMEF Fès (2024–2025)</h3>
+                    <p>Professional teacher training, crowned by my supervised personal project (PPE): <strong>EvalStar</strong>, a gamified assessment platform.</p>
+                </li>
+                <li>
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <h3>Computer Science Teacher — Collège Imam Muslim, Oujda</h3>
+                    <p>Teaching computer science to 7 middle-school classes, and creating educational videos and digital tools for my students.</p>
+                </li>
+                <li>
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <h3>Master's in Web Intelligence &amp; Data Science — FSDM Fès (2026–2027)</h3>
+                    <p>A weekend Master's programme (temps aménagé) combining teaching in Oujda with advanced studies in data, AI and web technologies in Fès.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Contact -->
+        <section class="section container" id="contact">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-intro">
+                Want to talk about education technology, web development, or a collaboration?
+                The best way to reach me is on LinkedIn or GitHub.
+            </p>
+            <div class="contact-links">
+                <a class="btn btn-primary" href="https://www.linkedin.com/in/hicham-labrahmi-5609b1292/" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="btn btn-outline" href="https://github.com/hishamlbr" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-outline" href="https://web.facebook.com/hicham.lbrahmi.5" target="_blank" rel="noopener">Facebook</a>
+                <a class="btn btn-outline" href="https://www.instagram.com/_labrahmi_/" target="_blank" rel="noopener">Instagram</a>
+                <a class="btn btn-outline" href="https://wa.me/+212636145092" target="_blank" rel="noopener">WhatsApp</a>
             </div>
+        </section>
+    </main>
 
-            <div class="card-pr">
-                <div class="img-pr">
-                    <img src="proj4.jpg" alt="">
-                </div>
-                <div class="info-pr">
-                    <strong><span>HTML-CSS-PHP-MYSQL</span></strong>
-                    <p>Student Attendance Management System</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
+    <footer class="site-footer">
+        <p>© 2026 Hicham Labrahmi — Computer Science Teacher &amp; Master's student in Web Intelligence &amp; Data Science.</p>
+    </footer>
 
-            <div class="card-pr">
-                <div class="img-pr">
-                    <img src="proj5.png" alt="">
-                </div>
-                <div class="info-pr">
-                    <strong><span>JavaScript</span></strong>
-                    <p>Automated Visa Application Form Filling Script</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-
-            <div class="card-pr">
-                <div class="img-pr">
-                    <img src="proj6.png" alt="">
-                </div>
-                <div class="info-pr">
-                    <strong><span>Python & TKINTER</span></strong>
-                    <p>Login Interface for Desktop applications</p>
-                    <a href="#"><i class='bx bx-link-external'></i></a>
-                </div>
-            </div>
-            
-        </div>
-        
-    </section>
-
-    <section class="contact"id="contact">
-        <h1>Contact <span>Me</span></h1>
-        <form id="contact-form">
-            <div class="form-group">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-            </div>
-            <div class="form-group">
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-            </div>
-            <div class="form-group">
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" required></textarea>
-            </div>
-            <button type="submit">Send</button>
-        </form>
-    </section>
-
-
-
-    <!-- Footer Section -->
-<footer>
-    <p>&copy; 2023 Hisham. All rights reserved.</p>
-    <div class="social-footer">
-        <a href="https://web.facebook.com/hicham.lbrahmi.5"><i class='bx bxl-facebook'></i></a>
-                <a href="https://www.instagram.com/_labrahmi_/"><i class='bx bxl-instagram'></i></a>
-                <a href="https://www.linkedin.com/in/hicham-labrahmi-5609b1292/"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://wa.me/+212636145092"><i class='bx bxl-whatsapp'></i></a>
-                <a href="https://github.com/hishamlbr"><i class='bx bxl-github'></i></a>
-    </div>
-</footer>
-
-<script>
-
- </script>
- 
-
+    <script>
+        // Mobile navigation toggle
+        const toggle = document.querySelector('.nav-toggle');
+        const links = document.getElementById('nav-links');
+        toggle.addEventListener('click', () => {
+            const open = links.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', open);
+        });
+        links.addEventListener('click', () => {
+            links.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+        });
+    </script>
 </body>
 </html>
